@@ -3,7 +3,7 @@
   {
    "id": "video",
    "name": "影音",
-   "glyph": "影",
+   "glyph": "Vid",
    "color": "#7C5CBF",
    "apps": [
     "newpipe",
@@ -30,7 +30,7 @@
   {
    "id": "music",
    "name": "音乐",
-   "glyph": "音",
+   "glyph": "Mus",
    "color": "#C25E7E",
    "apps": [
     "auxio",
@@ -61,7 +61,7 @@
   {
    "id": "reading",
    "name": "阅读",
-   "glyph": "读",
+   "glyph": "Rdr",
    "color": "#4A7FBF",
    "apps": [
     "mihon",
@@ -88,7 +88,7 @@
   {
    "id": "tools",
    "name": "工具",
-   "glyph": "工",
+   "glyph": "Utl",
    "color": "#0E7A5F",
    "apps": [
     "obtainium",
@@ -120,7 +120,7 @@
   {
    "id": "social",
    "name": "社交",
-   "glyph": "社",
+   "glyph": "Soc",
    "color": "#B7791F",
    "apps": [
     "tusky",
@@ -153,7 +153,7 @@
   {
    "id": "system",
    "name": "系统",
-   "glyph": "系",
+   "glyph": "Sys",
    "color": "#5B6B7A",
    "apps": [
     "shizuku",
@@ -188,7 +188,7 @@
   {
    "id": "work",
    "name": "效率",
-   "glyph": "效",
+   "glyph": "Eff",
    "color": "#3E7CB1",
    "apps": [
     "tasks",
@@ -236,7 +236,7 @@
   {
    "id": "games",
    "name": "游戏",
-   "glyph": "游",
+   "glyph": "Gms",
    "color": "#A85B32",
    "apps": [
     "shattered-pixel-dungeon",
@@ -268,7 +268,7 @@
   {
    "id": "skill",
    "name": "智能体 Skill",
-   "glyph": "技",
+   "glyph": "Skl",
    "color": "#4338CA",
    "apps": [
     "skill-active-learning",
@@ -361,7 +361,7 @@
   {
    "id": "agentapp",
    "name": "智能体应用",
-   "glyph": "智",
+   "glyph": "AI",
    "color": "#0891B2",
    "apps": [
     "pocketpal",
@@ -408,7 +408,7 @@
   {
    "id": "agentproj",
    "name": "智能体工具",
-   "glyph": "器",
+   "glyph": "Agt",
    "color": "#BE123C",
    "apps": [
     "langchain",
@@ -581,7 +581,7 @@
   {
    "id": "photo",
    "name": "拍照",
-   "glyph": "拍",
+   "glyph": "Cam",
    "color": "#7A5C2E",
    "apps": [
     "fossify-camera",
@@ -594,7 +594,7 @@
   {
    "id": "browser",
    "name": "浏览器",
-   "glyph": "览",
+   "glyph": "Web",
    "color": "#16A34A",
    "apps": [
     "firefox",
@@ -606,7 +606,7 @@
   {
    "id": "maps",
    "name": "地图导航",
-   "glyph": "图",
+   "glyph": "Map",
    "color": "#EA580C",
    "apps": [
     "osmand",
@@ -621,7 +621,7 @@
   {
    "id": "security",
    "name": "安全隐私",
-   "glyph": "盾",
+   "glyph": "Sec",
    "color": "#9333EA",
    "apps": [
     "orbot",
@@ -641,7 +641,7 @@
   {
    "id": "health",
    "name": "健康",
-   "glyph": "健",
+   "glyph": "Hlth",
    "color": "#84CC16",
    "apps": [
     "gadgetbridge",
